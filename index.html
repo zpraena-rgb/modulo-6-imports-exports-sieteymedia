@@ -1,15 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + TS</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <title>Juego de Siete y Media</title>
   </head>
   <body>
     <div id="app">
-      <h1>TypeScript Sandbox</h1>
+      <h1>Saca una carta</h1>
+      <div class="zona-juego">
+        <div class="controles controles-izquierda">
+          <button id="sacar" type="button">Pulsa para sacar una carta</button>
+          <button id="plantar" type="button">Pulsa para plantarte</button>
+        </div>
+    
+        <div class="zona-carta">
+          <img id="carta" src="/imagenes/back.jpg" alt="Carta baraja española" />
+          <p id="puntuacion"></p>
+          <p id="mensajes"></p>
+        </div>
+    
+        <div class="controles controles-derecha">
+          <button id="nueva-partida" type="button">Nueva partida</button>
+          <button id="pasado" type="button" disabled>Pulsa para saber que hubiese pasado</button>
+        </div>
+      </div>
+    
     </div>
     <script type="module" src="/src/main.ts"></script>
+
   </body>
 </html>
