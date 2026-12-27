@@ -1,86 +1,64 @@
-# 🎴 Juego de Siete y Media
+# 🎴 Siete y Media – Módulo 6
 
-## Descripción
+Ejercicio del **Módulo 6 de LemonCode**, en el que se trabaja la modularización de un proyecto con TypeScript mediante `import` y `export`.
 
-Proyecto desarrollado como parte de la **Tarea 5 del módulo 5 de LemonCode (TypeScript)**.
+## 📌 Descripción
 
-Se trata de una adaptación del tradicional juego de cartas Siete y Media. El objetivo es conseguir una puntuación lo más cercana posible a 7,5 puntos sin pasarse.
+Este proyecto es una continuación del juego de cartas Siete y Media desarrollado en el módulo anterior.
 
-El juego está desarrollado con TypeScript y cuenta con una interfaz web interactiva.
-
-## 🕹️ Reglas del juego
-
-- El jugador comienza con una puntuación de 0.
-- Puede sacar cartas para acumular puntos.
-- Las cartas del 1 al 7 tienen su valor numérico.
-- Las figuras (sota, caballo y rey) valen 0,5 puntos.
-- Si la puntuación supera los 7,5 puntos, el jugador pierde.
-- El jugador puede plantarse cuando quiera y consultar el resultado obtenido.
-- También existe una opción para descubrir qué habría pasado si hubiera seguido sacando cartas.
-- Se puede iniciar una nueva partida en cualquier momento.
-
-## ✨ Funcionalidades
-
-- Generación aleatoria de cartas.
-- Visualización de las cartas mediante imágenes.
-- Cálculo y actualización de la puntuación.
-- Comprobación automática de la condición de derrota.
-- Mensajes personalizados según el resultado de la partida.
-- Opción para plantarse.
-- Funcionalidad opcional para descubrir qué habría pasado al continuar jugando.
-- Reinicio de la partida.
-- Interfaz adaptable a diferentes tamaños de pantalla (responsive).
+El objetivo principal es dividir el código en diferentes módulos para organizar mejor las responsabilidades y facilitar su mantenimiento.
 
 ## 🛠️ Tecnologías utilizadas
 
-- HTML5
-- CSS3
 - TypeScript
+- HTML
+- CSS
 - Vite
+- JavaScript
+
+## 📂 Organización del proyecto
+
+El código se ha dividido en los siguientes módulos:
+
+- **model.ts:** contiene el estado del juego, las variables y los tipos.
+- **motor.ts:** contiene la lógica y las reglas del juego.
+- **ui.ts:** gestiona los elementos del DOM y la presentación visual.
+- **main.ts:** conecta los módulos y gestiona los eventos de los botones.
+
+## 🎯 Objetivos de aprendizaje
+
+- Comprender el uso de `export` e `import`.
+- Separar el código en módulos.
+- Organizar las responsabilidades de cada archivo.
+- Reutilizar funciones y tipos entre diferentes módulos.
+- Practicar la comunicación entre módulos mediante parámetros y valores de retorno.
 
 ## 🚀 Instalación y ejecución
 
-Para ejecutar el proyecto en local:
+Clonar el repositorio:
 
-1. Clonar el repositorio:
+```bash
+git clone https://github.com/zpraena-rgb/modulo-6-imports-exports-sieteymedia.git
+```
 
-   ```bash
-   git clone https://github.com/zpraena-rgb/modulo-5-juego-siete-y-media.git
-   ```
+Acceder a la carpeta del proyecto:
 
-2. Acceder a la carpeta del proyecto:
+```bash
+cd modulo-6-imports-exports-sieteymedia
+```
 
-   ```bash
-   cd nombre-del-proyecto
-   ```
+Instalar las dependencias:
 
-3. Instalar las dependencias:
+```bash
+npm install
+```
 
-   ```bash
-   npm install
-   ```
+Iniciar el servidor de desarrollo:
 
-4. Iniciar el servidor de desarrollo:
-
-   ```bash
-   npm run dev
-   ```
-
-5. Abrir en el navegador la dirección local que proporciona Vite.
-
-## 📚 Objetivo de aprendizaje
-
-Con este proyecto he puesto en práctica los conocimientos adquiridos en el módulo de TypeScript, trabajando especialmente con:
-
-- Declaración y tipado de variables.
-- Funciones y parámetros tipados.
-- Condicionales (`if / else`).
-- Estructuras `switch`.
-- Manipulación del DOM.
-- Gestión de eventos mediante `addEventListener`.
-- Uso de propiedades y métodos de elementos HTML.
-- Organización de estilos mediante CSS Grid y Flexbox.
+```bash
+npm run dev
+```
 
 ---
 
-**Proyecto realizado como práctica de aprendizaje de TypeScript – LemonCode.**
+**Proyecto realizado como parte del bootcamp de LemonCode.**
